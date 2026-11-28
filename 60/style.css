@@ -10,3 +10,9 @@
     background: repeating-linear-gradient( black 0px, black 5px, rgb(255, 255, 255) 5px, rgb(255, 255, 255) 10px);
     border: 1px solid black;
 }
+#fr{
+    width: 200px;
+    height: 200px;
+    background: repeating-linear-gradient(to bottom, black 2px, black 3px, white 3px,white 8px );
+    border: 1px solid black;
+}
