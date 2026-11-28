@@ -40,4 +40,9 @@
     background: radial-gradient(rgb(47, 47, 47) 8px, rgb(255, 255, 255) 30px,rgb(255, 255, 255) 40px, green 50px);
     border: 1px solid black;
 }
-
+#fu{
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(green 20px, rgb(255, 255, 255) 20px,rgb(255, 255, 255) 40px, green 40px);
+    border: 1px solid black;
+}
