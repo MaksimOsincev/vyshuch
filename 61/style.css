@@ -1,0 +1,6 @@
+#ff{
+    width: 200px;
+    height: 200px;
+    background: repeating-radial-gradient(circle at center, black 0px, black 6px, white 6px, white 12px);
+    border: 1px solid black;
+}
