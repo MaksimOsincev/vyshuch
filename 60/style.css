@@ -16,3 +16,9 @@
     background: repeating-linear-gradient(to bottom, black 2px, black 3px, white 3px,white 8px );
     border: 1px solid black;
 }
+#ft{
+    width: 200px;
+    height: 200px;
+    background: repeating-linear-gradient(45deg, red 0px, red 3px, white 3px,white 8px );
+    border: 1px solid black;
+}
