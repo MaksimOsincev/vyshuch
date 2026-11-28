@@ -22,5 +22,11 @@
     background: radial-gradient( #70e7ff , #006d9e);;
     border: 1px solid black;
 }
+#fr{
+    width: 200px;
+    height: 200px;
+    background: radial-gradient( #70e7ff 1px, #006d9e 100px);;
+    border: 1px solid black;
+}
 
 
