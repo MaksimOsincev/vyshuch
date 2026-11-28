@@ -1,0 +1,38 @@
+#ff{
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(yellow,white);
+    border: 1px solid black;
+}
+#fg{
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(to right, yellow,white);
+    border: 1px solid black;
+}
+#fd{
+    width: 200px;
+    height: 200px;
+     background: linear-gradient(to left, yellow,white);
+    border: 1px solid black;
+}
+#fs{
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(-45deg, red,white);
+    border: 1px solid black;
+}
+
+#fe{
+    width: 200px;
+    height: 200px;
+   background: linear-gradient(-90deg, blue,red);
+    border: 1px solid black;
+}
+#fn{
+    width: 200px;
+    height: 200px;
+   background: linear-gradient( white 50%,  red 50%);
+    border: 1px solid black;
+}
+
