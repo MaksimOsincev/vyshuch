@@ -28,5 +28,11 @@
     background: radial-gradient( #70e7ff 1px, #006d9e 100px);;
     border: 1px solid black;
 }
+#ft{
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(at 35px 45px,#48c8e2 1px, #006d9e 55px);;
+    border: 1px solid black;
+}
 
 
