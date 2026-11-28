@@ -34,5 +34,10 @@
     background: radial-gradient(at 35px 45px,#48c8e2 1px, #006d9e 55px);;
     border: 1px solid black;
 }
-
+#fy{
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(rgb(47, 47, 47) 8px, rgb(255, 255, 255) 30px,rgb(255, 255, 255) 40px, green 50px);
+    border: 1px solid black;
+}
 
