@@ -8,3 +8,16 @@
 #ff:hover{
      background-color: red;
 }
+#fg{
+    width: 250px;
+    height: 100px;
+    border: 1px solid red;
+    background-color: white;
+    transition:  color 2s, background-color 2s;
+    
+    color: red;
+}
+#fg:hover{
+     background-color: red;
+     color: white;
+}
