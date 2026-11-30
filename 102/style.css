@@ -1,0 +1,37 @@
+.parent {
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px solid red;
+}
+
+.child {
+    box-sizing: border-box;
+    height: 100px;
+    border: 1px solid green;
+}
+
+.child {
+    width: 100px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.two {
+    width: 220px;
+}
+
+.three {
+    width: 340px;
+}
+
+.four {
+    width: 460px;
+}
+
+.two .child:nth-child(2n), .three .child:nth-child(3n), .four .child:nth-child(4n) {
+    margin-right: 0;
+}
+
+.two .child:nth-last-child(-n+2), .three .child:nth-last-child(-n+3), .four .child:nth-last-child(-n+4) {
+    margin-bottom: 0;
+}
