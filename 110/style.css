@@ -1,0 +1,40 @@
+/* Общие стили для всех контейнеров (как в вашем примере) */
+#parent1, #parent2, #parent3 {
+    display: grid;
+	justify-content: flex-end;
+	align-content: flex-start;
+	grid-template-columns: 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+
+
+#parent1 > div, #parent2 > div, #parent3 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+    width: 60px;
+    height: 40px;
+}
+
+#parent1 {
+    grid-template-columns: 1fr 1fr;
+    justify-items: start;
+    align-items: center;
+}
+
+#parent2 {
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    align-items: end;
+}
+
+#parent3 {
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: end;
+    align-items: center;
+}
