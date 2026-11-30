@@ -1,0 +1,87 @@
+.parent {
+    display: flex;
+    height: 200px;
+    border: 1px solid red;
+}
+
+.child {
+    height: 50px;
+    border: 1px solid green;
+}
+
+.outline .child {
+    border: 0;
+    outline: 1px solid green;
+    outline-offset: -1px;
+}
+
+.case-1 {
+    width: 900px;
+}
+
+.case-1 .child:nth-child(1) {
+    width: 400px;
+    flex-shrink: 2;
+}
+
+.case-1 .child:nth-child(2) {
+    width: 200px;
+}
+
+.case-1 .child:nth-child(3) {
+    width: 200px;
+}
+
+.case-1 .child:nth-child(4) {
+    width: 200px;
+}
+
+.case-2 {
+    width: 200px;
+}
+
+.case-2 .child {
+    width: 100px;
+}
+
+.case-2 .child:nth-child(1) {
+    flex-shrink: 2;
+}
+
+.case-3 {
+    width: 200px;
+}
+
+.case-3 .child {
+    width: 100px;
+}
+
+.case-3 .child:nth-child(1) {
+    flex-shrink: 3;
+}
+
+.case-3 .child:nth-child(2) {
+    flex-shrink: 2;
+}
+
+.case-4 {
+    width: 500px;
+}
+
+.case-4 .child:nth-child(1) {
+    width: 300px;
+    flex-shrink: 3;
+}
+
+.case-4 .child:nth-child(2) {
+    width: 200px;
+    flex-shrink: 2;
+}
+
+.case-4 .child:nth-child(3) {
+    width: 200px;
+}
+
+.case-4 .child:nth-child(4) {
+    width: 200px;
+}
