@@ -1,0 +1,14 @@
+#ff {
+    padding: 50px;
+}
+
+#fq {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+}
+
+#ff:hover #fq {
+    transform: scale(1.5);
+}
