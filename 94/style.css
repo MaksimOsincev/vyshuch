@@ -1,0 +1,32 @@
+.parent {
+    display: flex;
+    height: 200px;
+    border: 1px solid red;
+}
+
+.child {
+    height: 50px;
+    border: 1px solid green;
+}
+
+.outline .child {
+    border: 0;
+    outline: 1px solid green;
+    outline-offset: -1px;
+}
+
+.case-1 {
+    width: 700px;
+}
+
+.case-1 .child {
+    width: 200px;
+}
+
+.case-2 {
+    width: 200px;
+}
+
+.case-2 .child {
+    width: 100px;
+}
