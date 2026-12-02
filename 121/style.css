@@ -1,0 +1,41 @@
+#parent1, #parent2, #parent3 {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 600px;
+	height: 250px;
+	margin-bottom: 20px;
+}
+
+#parent1 > div,
+#parent2 > div,
+#parent3 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+
+#parent1 .sub,
+#parent3 .sub {
+	display: subgrid;
+	grid-template-columns: 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 5px;
+}
+
+#parent2 .sub {
+	display: subgrid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 5px;
+}
+
+.sub > div {
+	padding: 6px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
