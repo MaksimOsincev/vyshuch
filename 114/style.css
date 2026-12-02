@@ -1,0 +1,32 @@
+#parent1, #parent2, #parent3 {
+	display: grid;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 250px;
+	width: 500px;
+	margin-bottom: 20px;
+}
+
+#parent1 > div,
+#parent2 > div,
+#parent3 > div {
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1 {
+	grid-template-columns: repeat(2, 100px);
+	place-items: center start;
+}
+
+#parent2 {
+	grid-template-columns: repeat(3, 100px);
+	place-items: center center;
+}
+
+#parent3 {
+	grid-template-columns: repeat(3, 100px);
+	place-items: start end;
+}
