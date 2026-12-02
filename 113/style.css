@@ -1,0 +1,35 @@
+#parent1, #parent2, #parent3 {
+	display: grid;
+	grid-gap: 10px;
+	padding: 10px;
+	height: 200px;
+	width: 400px;
+	border: 2px solid #696989;
+	margin-bottom: 20px;
+}
+
+#parent1 > div,
+#parent2 > div,
+#parent3 > div {
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1 {
+	grid-template-columns: 100px 100px;
+	grid-template-rows: repeat(3, 1fr);
+	justify-items: start;
+}
+
+#parent2 {
+	grid-template-columns: repeat(3, 100px);
+	grid-template-rows: repeat(2, 1fr);
+	justify-items: center;
+}
+
+#parent3 {
+	grid-template-columns: repeat(3, 100px);
+	grid-template-rows: repeat(2, 1fr);
+	justify-items: end;
+}
