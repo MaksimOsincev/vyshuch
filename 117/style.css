@@ -1,0 +1,53 @@
+#parent1, #parent2, #parent3, #parent4 {
+	display: grid;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 250px;
+	width: 400px;
+	margin-bottom: 20px;
+}
+
+#parent1 > div,
+#parent2 > div,
+#parent3 > div,
+#parent4 > div {
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1 {
+	grid-template-columns: repeat(3, 100px);
+	grid-template-rows: repeat(2, 1fr);
+}
+
+#parent1 .elem2 {
+	justify-self: start;
+	align-self: center;
+}
+
+#parent2, #parent3, #parent4 {
+	grid-template-columns: 100px 100px;
+	grid-template-rows: repeat(3, 1fr);
+}
+
+#parent2 .elem3 {
+	justify-self: center;
+	align-self: end;
+}
+
+#parent3 .elem4 {
+	justify-self: end;
+	align-self: center;
+}
+
+#parent4 .elem5 {
+	justify-self: start;
+	align-self: start;
+}
+
+#parent4 .elem6 {
+	justify-self: end;
+	align-self: center;
+}
