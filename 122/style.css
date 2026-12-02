@@ -1,0 +1,27 @@
+#parent1, #parent2, #parent3 {
+	display: grid;
+	border: 2px solid gray;
+	padding: 10px;
+	width: 600px;
+	height: 300px;
+	margin-bottom: 20px;
+}
+
+#parent1 > div,
+#parent2 > div,
+#parent3 > div {
+	padding: 10px;
+	border: 1px solid gray;
+}
+
+#parent1 {
+	grid: repeat(6, 1fr) / repeat(2, 1fr);
+}
+
+#parent2 {
+	grid: 1fr 1fr 2fr 2fr / 0.5fr 1fr 1.5fr;
+}
+
+#parent3 {
+	grid: 1fr 1fr 2fr / 2fr 0.5fr 1fr 0.5fr;
+}
