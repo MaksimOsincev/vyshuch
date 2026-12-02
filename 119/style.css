@@ -1,0 +1,125 @@
+#parent1, #parent2, #parent3, #parent4 {
+	display: grid;
+	grid: repeat(6, 1fr) / repeat(6, 1fr);
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 400px;
+	height: 300px;
+	margin-bottom: 20px;
+}
+
+#parent1 > div,
+#parent2 > div,
+#parent3 > div,
+#parent4 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+
+#parent1 .elem1,
+#parent2 .elem1 {
+	background-color: pink;
+	grid-column: 3 / 7;
+	grid-row: 1 / 5;
+}
+
+#parent1 .elem2,
+#parent2 .elem2 {
+	background-color: orange;
+	grid-column: 2 / 4;
+	grid-row: 3 / 7;
+}
+
+#parent1 .elem3,
+#parent2 .elem3 {
+	background-color: green;
+	grid-column: 1 / 3;
+	grid-row: 2 / 5;
+}
+
+#parent1 .elem4,
+#parent2 .elem4 {
+	background-color: lightblue;
+	grid-column: 4 / 6;
+	grid-row: 2 / 7;
+}
+
+#parent1 .elem1 {
+	order: 2;
+}
+#parent1 .elem2 {
+	order: 3;
+}
+#parent1 .elem3 {
+	order: 1;
+}
+#parent1 .elem4 {
+	order: 4;
+}
+
+#parent2 .elem1 {
+	z-index: 2;
+}
+#parent2 .elem2 {
+	z-index: 3;
+}
+#parent2 .elem3 {
+	z-index: 1;
+}
+#parent2 .elem4 {
+	z-index: 4;
+}
+
+#parent3 .elem1,
+#parent4 .elem1 {
+	background-color: pink;
+	grid-column: 2 / 6;
+	grid-row: 2 / 7;
+}
+
+#parent3 .elem2,
+#parent4 .elem2 {
+	background-color: orange;
+	grid-column: 4 / 7;
+	grid-row: 3 / 5;
+}
+
+#parent3 .elem3,
+#parent4 .elem3 {
+	background-color: green;
+	grid-column: 3 / 5;
+	grid-row: 1 / 6;
+}
+
+#parent3 .elem4,
+#parent4 .elem4 {
+	background-color: lightblue;
+	grid-column: 1 / 3;
+	grid-row: 4 / 5;
+}
+
+#parent3 .elem1 {
+	order: 1;
+}
+#parent3 .elem2 {
+	order: 3;
+}
+#parent3 .elem3 {
+	order: 4;
+}
+#parent3 .elem4 {
+	order: 2;
+}
+
+#parent4 .elem1 {
+	z-index: 1;
+}
+#parent4 .elem2 {
+	z-index: 3;
+}
+#parent4 .elem3 {
+	z-index: 4;
+}
+#parent4 .elem4 {
+	z-index: 2;
+}
