@@ -1,0 +1,76 @@
+.parent1, .parent2 {
+	display: flex;
+	flex-wrap: wrap;
+	width: 95%;
+	margin: 50px auto;
+}
+
+.parent1 .child {
+	box-sizing: border-box;
+	height: 100px;
+	padding: 20px;
+	margin-bottom: 0.75%;
+	border: 1px solid green;
+}
+
+@media (max-width: 600px) {
+	.parent1 .child {
+		width: calc(100% / 2 - 0.75% * 1 / 2);
+	}
+	.parent1 .child:not(:nth-child(2n)) {
+		margin-right: 0.75%;
+	}
+}
+
+@media (min-width: 600px) and (max-width: 1000px) {
+	.parent1 .child {
+		width: calc(100% / 4 - 0.75% * 3 / 4);
+	}
+	.parent1 .child:not(:nth-child(4n)) {
+		margin-right: 0.75%;
+	}
+}
+
+@media (min-width: 1000px) {
+	.parent1 .child {
+		width: calc(100% / 8 - 0.75% * 7 / 8);
+	}
+	.parent1 .child:not(:nth-child(8n)) {
+		margin-right: 0.75%;
+	}
+}
+
+.parent2 .child {
+	box-sizing: border-box;
+	height: 100px;
+	padding: 20px;
+	margin-bottom: 20px;
+	border: 1px solid green;
+}
+
+@media (max-width: 600px) {
+	.parent2 .child {
+		width: calc(100% / 2 - 20px * 1 / 2);
+	}
+	.parent2 .child:not(:nth-child(2n)) {
+		margin-right: 20px;
+	}
+}
+
+@media (min-width: 600px) and (max-width: 1000px) {
+	.parent2 .child {
+		width: calc(100% / 4 - 20px * 3 / 4);
+	}
+	.parent2 .child:not(:nth-child(4n)) {
+		margin-right: 20px;
+	}
+}
+
+@media (min-width: 1000px) {
+	.parent2 .child {
+		width: calc(100% / 8 - 20px * 7 / 8);
+	}
+	.parent2 .child:not(:nth-child(8n)) {
+		margin-right: 20px;
+	}
+}
